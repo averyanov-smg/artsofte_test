@@ -9,7 +9,7 @@
 const { test, expect } = require('@playwright/test');
 
 const EVALUATION_URL =
-  'https://m53.ru/buy-cars/used/subaru/forester-2007/u3321263(online-evaluation:online-evaluation)';
+  'https://m53.ru/buy-cars/used/toyota/land-cruiser/u3283025(online-evaluation:online-evaluation)';
 const AUTOTEKA_EVALUATION_PATH = '/autoteka/request-report/evaluation';
 
 function licensePlate() {
